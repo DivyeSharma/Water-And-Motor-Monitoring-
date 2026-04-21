@@ -75,4 +75,4 @@ The system follows a modular architecture:
 Distributed under the MIT License.
 
 ## 👥 Contributors
-- **Manas Patel** - Lead Developer
+- **Divye Sharma** - Lead Developer
