@@ -1,0 +1,8 @@
+venv/
+venv_new/
+__pycache__/
+*.pyc
+.env
+.vscode/
+ai_models.pkl
+water_ai_models.pkl
